@@ -1,0 +1,57 @@
+.doctor-table-container {
+    margin-top: 40px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.doctor-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.doctor-table thead {
+    background: #1976d2;
+    color: white;
+}
+
+.doctor-table th {
+    padding: 18px;
+    text-align: left;
+}
+
+.doctor-table td {
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.doctor-table tbody tr:hover {
+    background: #f7faff;
+}
+
+.start-btn {
+    background: #43a047;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    background: #2e7d32;
+}
+
+.complete-btn {
+    background: #ff9800;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.complete-btn:hover {
+    background: #ef6c00;
+}

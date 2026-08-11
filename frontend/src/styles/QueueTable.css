@@ -1,0 +1,36 @@
+.queue-table-container {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.queue-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.queue-table thead {
+  background: #1976d2;
+  color: white;
+}
+
+.queue-table th {
+  padding: 18px;
+  text-align: left;
+  font-size: 17px;
+}
+
+.queue-table td {
+  padding: 16px 18px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.queue-table tbody tr:hover {
+  background: #f5f9ff;
+  transition: 0.3s;
+}
+
+.queue-table tbody tr:last-child td {
+  border-bottom: none;
+}

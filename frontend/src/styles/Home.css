@@ -1,0 +1,65 @@
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px;
+}
+
+.hero-left{
+    width:50%;
+}
+
+.hero-left h1{
+    font-size:52px;
+    color:#0F3D91;
+    line-height:1.2;
+}
+
+.hero-left p{
+    margin:25px 0;
+    color:#666;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.buttons{
+    display:flex;
+    flex-direction:row;
+    gap:15px;
+    width:450px;
+}
+
+.primary,
+.secondary,
+.doctors,
+.admin {
+    width: 170px;
+    height: 60px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    color: white;
+}
+
+.primary{
+    background:#1565C0;
+}
+
+.secondary{
+    background:#2E7D32;
+}
+
+.doctors{
+    background:#673AB7;
+}
+
+.admin{
+    background-color: #0F3D91;
+}
+
+.hero-right img{
+    width:600px;
+    height:510px;
+    border-radius: 15px;
+    box-shadow: 5px 8px 10px  rgba(0, 0, 0, 0.47);
+}
